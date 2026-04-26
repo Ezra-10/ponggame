@@ -1,0 +1,49 @@
+body {
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #0d0d0d; /* Sesuai warna background di repo */
+  color: #ffffff;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+#ui-container {
+  margin-bottom: 20px;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#status { color: #00ffcc; margin: 5px 0; }
+#roleText { color: #aaaaaa; font-size: 14px; }
+
+canvas {
+  background: #000;
+  border: 2px solid #1f1f1f; /* Sesuai border di repo */
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #1f1f1f;
+  color: white;
+  border: 1px solid #333;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #333;
+}
